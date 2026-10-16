@@ -1,4 +1,5 @@
 window.ASSESSMENT_DATA = {
+  "sourceVersion": "v3.0",
   "themes": [
     "AI战略",
     "场景与运营",
@@ -35,28 +36,26 @@ window.ASSESSMENT_DATA = {
     }
   ],
   "roles": [
-    "高管/CEO/董事会",
-    "战略部/PMO",
-    "业务负责人",
+    "高管层",
+    "战略部",
+    "业务与产品负责人",
     "财务",
-    "HR/组织发展",
-    "IT/架构/云平台",
-    "AI负责人/AI团队",
-    "AI平台/平台团队",
-    "数据治理/CDAO",
-    "产品负责人",
-    "法务/合规/风控",
-    "安全/隐私",
-    "采购/生态",
-    "AI治理委员会/ESG"
+    "HR与组织发展",
+    "IT架构与基础设施",
+    "AI应用与模型团队",
+    "AI平台工程团队",
+    "数据治理团队",
+    "法务合规与安全风控"
   ],
   "questions": [
     {
-      "id": "q-001",
+      "id": "v3-q-001",
+      "sourceRow": 2,
       "theme": "AI战略",
       "secondary": "高管层准备度",
+      "secondaryDefinition": "评估企业高层是否将AI纳入公司战略议程，并在愿景、路线图、资源投入、决策参与和组织推动方面形成明确共识与持续支持。",
       "dimension": "企业AI愿景与路线图",
-      "question": "企业的AI愿景与整体战略是否清晰一致？",
+      "question": "企业是否形成与整体战略一致的AI愿景、发展目标、实施路线图和阶段性里程碑？",
       "levels": [
         "尚处于AI认知或探索阶段，未形成明确AI愿景和路线图。",
         "部分团队在规划中提及AI，但企业层面尚未形成统一方向。",
@@ -66,16 +65,39 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "高管层",
       "roles": [
-        "高管/CEO/董事会",
-        "战略部/PMO",
-        "业务负责人"
+        "高管层"
       ]
     },
     {
-      "id": "q-002",
+      "id": "v3-q-002",
+      "sourceRow": 3,
+      "theme": "AI战略",
+      "secondary": "高管层准备度",
+      "secondaryDefinition": "评估企业高层是否将AI纳入公司战略议程，并在愿景、路线图、资源投入、决策参与和组织推动方面形成明确共识与持续支持。",
+      "dimension": "高管投入与持续推动",
+      "question": "高管层是否持续参与AI重大决策、资源协调和进展复盘，并对AI转型结果承担明确责任？",
+      "levels": [
+        "高管层未参与AI重大决策，资源协调和推进主要由个别团队临时推动，缺乏明确责任。",
+        "高管偶尔听取汇报或支持重点试点，但参与不持续，资源协调和责任机制较弱。",
+        "已明确高管牵头或赞助机制，定期参与重要决策和进展复盘，但覆盖范围或问责机制不完整。",
+        "高管持续参与战略决策、资源协调和阶段复盘，对主要AI转型目标和结果承担明确责任。",
+        "高管层将AI纳入常态化经营治理，基于价值与风险动态调整资源，并通过明确问责持续推动企业级转型。"
+      ],
+      "necessity": "强",
+      "weight": 5,
+      "primaryAssessor": "高管层",
+      "roles": [
+        "高管层"
+      ]
+    },
+    {
+      "id": "v3-q-003",
+      "sourceRow": 4,
       "theme": "AI战略",
       "secondary": "生态与合作管理",
+      "secondaryDefinition": "评估企业是否从战略层面规划AI生态合作，包括技术伙伴、模型供应商、云平台、学术机构、行业联盟和外部创新资源的引入与管理。",
       "dimension": "生态合作策略",
       "question": "企业是否建立AI生态合作策略，包括模型供应商、云平台、技术伙伴、学术机构和行业联盟？",
       "levels": [
@@ -87,17 +109,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "弱",
       "weight": 3,
+      "primaryAssessor": "战略部",
       "roles": [
-        "高管/CEO/董事会",
-        "战略部/PMO",
-        "业务负责人",
-        "财务"
+        "战略部"
       ]
     },
     {
-      "id": "q-003",
+      "id": "v3-q-004",
+      "sourceRow": 5,
       "theme": "AI战略",
       "secondary": "生态与合作管理",
+      "secondaryDefinition": "评估企业是否从战略层面规划AI生态合作，包括技术伙伴、模型供应商、云平台、学术机构、行业联盟和外部创新资源的引入与管理。",
       "dimension": "伙伴价值评估",
       "question": "企业是否对AI生态合作伙伴的能力、风险、成本和长期价值进行评估？",
       "levels": [
@@ -109,17 +131,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "弱",
       "weight": 3,
+      "primaryAssessor": "战略部",
       "roles": [
-        "战略部/PMO",
-        "业务负责人",
-        "财务",
-        "AI负责人/AI团队"
+        "战略部"
       ]
     },
     {
-      "id": "q-004",
+      "id": "v3-q-005",
+      "sourceRow": 6,
       "theme": "AI战略",
       "secondary": "生态与合作管理",
+      "secondaryDefinition": "评估企业是否从战略层面规划AI生态合作，包括技术伙伴、模型供应商、云平台、学术机构、行业联盟和外部创新资源的引入与管理。",
       "dimension": "生态治理机制",
       "question": "企业是否建立AI生态合作的治理机制，包括准入、评估、复盘和退出机制？",
       "levels": [
@@ -131,17 +153,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "弱",
       "weight": 3,
+      "primaryAssessor": "法务合规与安全风控",
       "roles": [
-        "战略部/PMO",
-        "业务负责人",
-        "HR/组织发展",
-        "AI负责人/AI团队"
+        "法务合规与安全风控"
       ]
     },
     {
-      "id": "q-005",
+      "id": "v3-q-006",
+      "sourceRow": 7,
       "theme": "AI战略",
       "secondary": "数据、算法与基础设施战略",
+      "secondaryDefinition": "评估企业是否明确AI所需的数据、算法、算力、平台和基础设施建设方向，并形成支撑AI长期发展的技术与数据战略规划。",
       "dimension": "数据战略规划",
       "question": "企业是否制定支撑AI长期发展的数据战略，包括数据资产、数据质量和数据可用性规划？",
       "levels": [
@@ -153,15 +175,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "数据治理团队",
       "roles": [
-        "业务负责人",
-        "HR/组织发展"
+        "数据治理团队"
       ]
     },
     {
-      "id": "q-006",
+      "id": "v3-q-007",
+      "sourceRow": 8,
       "theme": "AI战略",
       "secondary": "数据、算法与基础设施战略",
+      "secondaryDefinition": "评估企业是否明确AI所需的数据、算法、算力、平台和基础设施建设方向，并形成支撑AI长期发展的技术与数据战略规划。",
       "dimension": "算法与模型战略",
       "question": "企业是否明确不同AI场景下模型、算法和基础模型的选型与演进策略？",
       "levels": [
@@ -173,19 +197,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "AI应用与模型团队",
       "roles": [
-        "高管/CEO/董事会",
-        "战略部/PMO",
-        "业务负责人",
-        "AI负责人/AI团队",
-        "法务/合规/风控",
-        "采购/生态"
+        "AI应用与模型团队"
       ]
     },
     {
-      "id": "q-007",
+      "id": "v3-q-008",
+      "sourceRow": 9,
       "theme": "AI战略",
       "secondary": "数据、算法与基础设施战略",
+      "secondaryDefinition": "评估企业是否明确AI所需的数据、算法、算力、平台和基础设施建设方向，并形成支撑AI长期发展的技术与数据战略规划。",
       "dimension": "基础设施战略",
       "question": "企业是否明确AI所需算力、平台、网络、存储和工具链的长期建设规划？",
       "levels": [
@@ -197,19 +219,19 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "IT架构与基础设施",
       "roles": [
-        "高管/CEO/董事会",
-        "数据治理/CDAO",
-        "法务/合规/风控",
-        "采购/生态"
+        "IT架构与基础设施"
       ]
     },
     {
-      "id": "q-008",
+      "id": "v3-q-009",
+      "sourceRow": 10,
       "theme": "AI战略",
       "secondary": "投资管理",
-      "dimension": "资金机制",
-      "question": "AI举措当前如何获得资金支持？是否针对PoC、试点和规模化阶段设置不同资金机制？",
+      "secondaryDefinition": "评估企业是否建立覆盖AI探索、试点和规模化阶段的预算与资金机制，并对AI投入进行成本归集、收益跟踪、投后复盘和动态调整。",
+      "dimension": "分阶段资金机制",
+      "question": "企业是否针对AI探索、PoC、试点和规模化推广建立差异化预算、审批和资金拨付机制？",
       "levels": [
         "资金安排临时且缺乏结构，AI工作主要依赖单个团队预算，未区分PoC、试点和规模化阶段。",
         "已意识到不同阶段需要不同资金机制，但安排仍较非正式；PoC可能有少量预算，规模化缺乏明确路径。",
@@ -219,17 +241,39 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "财务",
       "roles": [
-        "高管/CEO/董事会",
-        "战略部/PMO",
-        "产品负责人",
-        "采购/生态"
+        "财务"
       ]
     },
     {
-      "id": "q-009",
+      "id": "v3-q-010",
+      "sourceRow": 11,
+      "theme": "AI战略",
+      "secondary": "投资管理",
+      "secondaryDefinition": "评估企业是否建立覆盖AI探索、试点和规模化阶段的预算与资金机制，并对AI投入进行成本归集、收益跟踪、投后复盘和动态调整。",
+      "dimension": "AI投资复盘与动态调整",
+      "question": "企业是否持续跟踪AI项目的实际投入与价值实现，并依据投后复盘结果调整预算、追加投入或终止投资？",
+      "levels": [
+        "未持续跟踪AI项目实际投入和价值实现，预算拨付后缺少投后复盘或调整。",
+        "仅对少数项目开展成本或收益回顾，但口径不统一，预算调整主要依赖临时决策。",
+        "已建立初步投入与价值跟踪及投后复盘机制，但覆盖不完整，预算调整和退出执行不一致。",
+        "定期按统一口径复盘主要AI项目，根据价值实现、风险和资源占用进行预算追加、调整或终止。",
+        "投后管理与投资组合治理充分联动，能够动态重配资金、及时止损并持续提升整体AI投资回报。"
+      ],
+      "necessity": "强",
+      "weight": 5,
+      "primaryAssessor": "财务",
+      "roles": [
+        "财务"
+      ]
+    },
+    {
+      "id": "v3-q-011",
+      "sourceRow": 12,
       "theme": "AI战略",
       "secondary": "员工赋能与变革",
+      "secondaryDefinition": "评估企业是否从战略层面规划员工AI能力提升、岗位能力重塑和组织变革方向，并通过培训、沟通和变革管理机制推动全员适应AI转型。",
       "dimension": "员工赋能战略",
       "question": "企业是否从战略层面明确员工AI赋能目标、覆盖人群和推进路径？",
       "levels": [
@@ -241,18 +285,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "HR与组织发展",
       "roles": [
-        "战略部/PMO",
-        "业务负责人",
-        "IT/架构/云平台",
-        "AI平台/平台团队",
-        "数据治理/CDAO"
+        "HR与组织发展"
       ]
     },
     {
-      "id": "q-010",
+      "id": "v3-q-012",
+      "sourceRow": 13,
       "theme": "AI战略",
       "secondary": "员工赋能与变革",
+      "secondaryDefinition": "评估企业是否从战略层面规划员工AI能力提升、岗位能力重塑和组织变革方向，并通过培训、沟通和变革管理机制推动全员适应AI转型。",
       "dimension": "岗位能力重塑",
       "question": "企业是否识别AI对关键岗位职责、能力模型和工作方式的影响，并制定能力重塑方案？",
       "levels": [
@@ -264,17 +307,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "HR与组织发展",
       "roles": [
-        "业务负责人",
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队"
+        "HR与组织发展"
       ]
     },
     {
-      "id": "q-011",
+      "id": "v3-q-013",
+      "sourceRow": 14,
       "theme": "AI战略",
       "secondary": "战略价值管理",
+      "secondaryDefinition": "评估企业是否明确AI战略价值目标，并将AI与业务增长、效率提升、客户体验、风险控制和竞争优势等企业级价值目标相连接。",
       "dimension": "战略价值目标",
       "question": "企业是否明确AI对业务增长、效率提升、客户体验、风险控制和竞争优势的战略价值目标？",
       "levels": [
@@ -286,17 +329,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "高管层",
       "roles": [
-        "业务负责人",
-        "财务",
-        "IT/架构/云平台",
-        "AI平台/平台团队"
+        "高管层"
       ]
     },
     {
-      "id": "q-012",
+      "id": "v3-q-014",
+      "sourceRow": 15,
       "theme": "AI战略",
       "secondary": "治理、合规、伦理与可持续性",
+      "secondaryDefinition": "评估企业是否在战略层面建立AI治理、合规、伦理和可持续发展原则，确保AI发展方向符合监管要求、社会责任和长期可持续目标。",
       "dimension": "治理与决策权限",
       "question": "是否建立治理结构和决策机制，以确保AI举措持续对齐企业战略目标？",
       "levels": [
@@ -308,18 +351,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "战略部",
       "roles": [
-        "战略部/PMO",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "法务/合规/风控",
-        "采购/生态"
+        "战略部"
       ]
     },
     {
-      "id": "q-013",
+      "id": "v3-q-015",
+      "sourceRow": 16,
       "theme": "AI战略",
       "secondary": "治理、合规、伦理与可持续性",
+      "secondaryDefinition": "评估企业是否在战略层面建立AI治理、合规、伦理和可持续发展原则，确保AI发展方向符合监管要求、社会责任和长期可持续目标。",
       "dimension": "战略级伦理原则",
       "question": "企业是否在AI战略中明确伦理、公平、透明、问责和可持续性原则？",
       "levels": [
@@ -331,18 +373,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "法务合规与安全风控",
       "roles": [
-        "战略部/PMO",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "法务/合规/风控",
-        "采购/生态"
+        "法务合规与安全风控"
       ]
     },
     {
-      "id": "q-014",
+      "id": "v3-q-016",
+      "sourceRow": 17,
       "theme": "AI战略",
       "secondary": "治理、合规、伦理与可持续性",
+      "secondaryDefinition": "评估企业是否在战略层面建立AI治理、合规、伦理和可持续发展原则，确保AI发展方向符合监管要求、社会责任和长期可持续目标。",
       "dimension": "可持续性战略要求",
       "question": "企业是否将AI对环境、社会责任和可持续经营的影响纳入战略评估？",
       "levels": [
@@ -354,18 +395,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "弱",
       "weight": 3,
+      "primaryAssessor": "法务合规与安全风控",
       "roles": [
-        "战略部/PMO",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "法务/合规/风控",
-        "采购/生态"
+        "法务合规与安全风控"
       ]
     },
     {
-      "id": "q-015",
+      "id": "v3-q-017",
+      "sourceRow": 18,
       "theme": "场景与运营",
       "secondary": "AI 场景识别与投资组合管理",
+      "secondaryDefinition": "评估企业是否建立从业务痛点、流程瓶颈、客户需求和战略重点中系统发现AI场景的机制，并通过统一的用例组合管理和优先级排序，确保AI项目投入与企业战略和资源约束动态匹配。",
       "dimension": "商业案例",
       "question": "是否有明确且经批准的方法，用于评估、排序和复核AI商业案例？",
       "levels": [
@@ -377,17 +417,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "战略部",
       "roles": [
-        "战略部/PMO",
-        "业务负责人",
-        "财务",
-        "AI负责人/AI团队"
+        "战略部"
       ]
     },
     {
-      "id": "q-016",
+      "id": "v3-q-018",
+      "sourceRow": 19,
       "theme": "场景与运营",
       "secondary": "AI 场景识别与投资组合管理",
+      "secondaryDefinition": "评估企业是否能够从业务痛点、流程瓶颈、客户需求和战略重点中系统识别AI场景，并从业务价值、数据可用性、技术可行性、风险水平和落地复杂度等方面进行综合评估。",
       "dimension": "场景发现与可行性评估",
       "question": "企业是否能够从业务痛点中系统识别AI场景，并综合评估其业务价值、数据可用性、技术可行性和落地风险？",
       "levels": [
@@ -399,20 +439,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "业务负责人",
-        "财务",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "数据治理/CDAO",
-        "产品负责人",
-        "法务/合规/风控"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-017",
+      "id": "v3-q-019",
+      "sourceRow": 20,
       "theme": "场景与运营",
       "secondary": "AI 场景识别与投资组合管理",
+      "secondaryDefinition": "评估企业是否能够从业务痛点、流程瓶颈、客户需求和战略重点中系统识别AI场景，并从业务价值、数据可用性、技术可行性、风险水平和落地复杂度等方面进行综合评估。",
       "dimension": "用例组合与优先级管理",
       "question": "企业是否对AI场景进行统一组合管理、动态优先级调整，并与预算、人力和平台资源联动？",
       "levels": [
@@ -424,41 +461,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "战略部",
       "roles": [
-        "高管/CEO/董事会",
-        "战略部/PMO",
-        "业务负责人",
-        "财务",
-        "IT/架构/云平台",
-        "AI负责人/AI团队"
+        "战略部"
       ]
     },
     {
-      "id": "q-018",
+      "id": "v3-q-020",
+      "sourceRow": 21,
       "theme": "场景与运营",
       "secondary": "AI 应用设计与价值验证",
-      "dimension": "阶段治理机制",
-      "question": "AI项目是否建立从探索、PoC到试点的阶段性治理与决策机制？",
-      "levels": [
-        "AI项目缺乏阶段划分，探索与生产之间没有明确边界或决策节点。",
-        "已有阶段意识，但PoC、试点和规模化之间的治理标准和决策节点不清晰。",
-        "已建立初步阶段治理流程，但各阶段的准入条件、退出标准和决策权限不够明确。",
-        "已形成清晰的阶段治理机制，每个阶段有明确准入、验证要求和退出/终止标准。",
-        "阶段治理体系成熟，能够基于数据化证据快速决策推进、调整或终止AI项目。"
-      ],
-      "necessity": "强",
-      "weight": 5,
-      "roles": [
-        "战略部/PMO",
-        "业务负责人",
-        "财务",
-        "AI负责人/AI团队"
-      ]
-    },
-    {
-      "id": "q-019",
-      "theme": "场景与运营",
-      "secondary": "AI 应用设计与价值验证",
+      "secondaryDefinition": "评估企业是否建立针对AI应用不确定性的阶段治理与价值验证体系，确保AI项目基于明确的业务假设和用户反馈，有序地从探索转向生产。",
       "dimension": "业务假设与验证",
       "question": "AI项目是否在立项和PoC阶段明确业务假设，并通过数据和用户反馈进行验证？",
       "levels": [
@@ -470,17 +483,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "数据治理/CDAO",
-        "产品负责人"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-020",
+      "id": "v3-q-021",
+      "sourceRow": 22,
       "theme": "场景与运营",
       "secondary": "AI 应用设计与价值验证",
+      "secondaryDefinition": "评估企业是否建立针对AI应用不确定性的阶段治理与价值验证体系，确保AI项目基于明确的业务假设和用户反馈，有序地从探索转向生产。",
       "dimension": "用户反馈与迭代",
       "question": "AI孵化阶段是否持续收集用户反馈，并驱动方案迭代优化？",
       "levels": [
@@ -492,16 +505,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "产品负责人"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-021",
+      "id": "v3-q-022",
+      "sourceRow": 23,
       "theme": "场景与运营",
       "secondary": "AI 应用设计与价值验证",
+      "secondaryDefinition": "评估企业是否建立针对AI应用不确定性的阶段治理与价值验证体系，确保AI项目基于明确的业务假设和用户反馈，有序地从探索转向生产。",
       "dimension": "试点评估与升级决策",
       "question": "AI试点是否有明确的效果评估标准和升级为生产的决策机制？",
       "levels": [
@@ -513,17 +527,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "战略部/PMO",
-        "业务负责人",
-        "财务",
-        "AI负责人/AI团队"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-022",
+      "id": "v3-q-023",
+      "sourceRow": 24,
       "theme": "场景与运营",
       "secondary": "AI 解决方案产品化与规模化推广",
+      "secondaryDefinition": "评估企业是否建立将已验证的AI试点转化为标准化、可复用、高可用的企业级服务或产品的能力，并通过平台化和规模化机制将成功方案推广到更多业务单元、区域或流程中。",
       "dimension": "运营模式",
       "question": "业务团队与技术团队在识别、排序和交付AI用例方面协作是否高效？",
       "levels": [
@@ -535,17 +549,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "战略部/PMO",
-        "业务负责人",
-        "AI负责人/AI团队",
-        "产品负责人"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-023",
+      "id": "v3-q-024",
+      "sourceRow": 25,
       "theme": "场景与运营",
       "secondary": "AI 解决方案产品化与规模化推广",
+      "secondaryDefinition": "评估企业是否建立将已验证的AI试点转化为标准化、可复用、高可用的企业级服务或产品的能力，并通过平台化和规模化机制将成功方案推广到更多业务单元、区域或流程中。",
       "dimension": "产品化与持续运营",
       "question": "AI用例上线后是否以产品化方式持续运营，并具备用户反馈、版本迭代和运行维护机制？",
       "levels": [
@@ -557,18 +571,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "业务负责人",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "数据治理/CDAO",
-        "产品负责人"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-024",
+      "id": "v3-q-025",
+      "sourceRow": 26,
       "theme": "场景与运营",
       "secondary": "AI 解决方案产品化与规模化推广",
+      "secondaryDefinition": "评估企业是否建立将已验证的AI试点转化为标准化、可复用、高可用的企业级服务或产品的能力，并通过平台化和规模化机制将成功方案推广到更多业务单元、区域或流程中。",
       "dimension": "规模化复制与推广",
       "question": "企业是否具备将成功AI用例复制到更多业务单元、区域或流程中的机制？",
       "levels": [
@@ -580,17 +593,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "战略部/PMO",
-        "业务负责人",
-        "AI负责人/AI团队",
-        "产品负责人"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-025",
+      "id": "v3-q-026",
+      "sourceRow": 27,
       "theme": "场景与运营",
       "secondary": "AI 运营与价值闭环管理",
+      "secondaryDefinition": "评估企业是否建立贯穿AI解决方案全生命周期的价值定义、追踪与反馈闭环，将AI投资与业务成果紧密挂钩，并基于洞察持续迭代优化AI解决方案。",
       "dimension": "价值跟踪",
       "question": "是否已定义一致的KPI、指标和成功标准，用于衡量AI转型带来的财务和非财务价值？",
       "levels": [
@@ -602,17 +615,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "财务",
       "roles": [
-        "战略部/PMO",
-        "业务负责人",
-        "财务",
-        "AI负责人/AI团队"
+        "财务"
       ]
     },
     {
-      "id": "q-026",
+      "id": "v3-q-027",
+      "sourceRow": 28,
       "theme": "场景与运营",
       "secondary": "AI 运营与价值闭环管理",
+      "secondaryDefinition": "评估企业是否建立贯穿AI解决方案全生命周期的价值定义、追踪与反馈闭环，将AI投资与业务成果紧密挂钩，并基于洞察持续迭代优化AI解决方案。",
       "dimension": "AI成本监控与优化",
       "question": "企业是否持续监控AI运行成本，并基于结果优化模型、算力和平台资源？",
       "levels": [
@@ -624,18 +637,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "业务负责人",
-        "财务",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "AI平台/平台团队"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-027",
+      "id": "v3-q-028",
+      "sourceRow": 29,
       "theme": "场景与运营",
       "secondary": "AI 运营与价值闭环管理",
+      "secondaryDefinition": "评估企业是否建立AI价值衡量体系，能够量化效率提升、成本节约、收入增长、体验改善和风险降低等收益，并将成功AI用例复制推广到更多业务单元、区域或流程中。",
       "dimension": "价值反馈与迭代优化",
       "question": "AI解决方案的价值表现是否被持续反馈至产品迭代和战略决策？",
       "levels": [
@@ -647,17 +659,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "战略部/PMO",
-        "业务负责人",
-        "AI负责人/AI团队",
-        "产品负责人"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-028",
+      "id": "v3-q-029",
+      "sourceRow": 30,
       "theme": "人才与组织变革",
       "secondary": "AI治理与组织模式",
+      "secondaryDefinition": "评估企业是否建立与AI战略相匹配的组织架构、决策机制与治理体系，明确业务、数据、模型、平台及风险管理等相关职责分工。",
       "dimension": "多方参与机制",
       "question": "是否有机制确保多元利益相关方参与AI风险评估、审批和持续监控？",
       "levels": [
@@ -669,19 +681,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "法务合规与安全风控",
       "roles": [
-        "业务负责人",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "数据治理/CDAO",
-        "法务/合规/风控",
-        "AI治理委员会/ESG"
+        "法务合规与安全风控"
       ]
     },
     {
-      "id": "q-029",
+      "id": "v3-q-030",
+      "sourceRow": 31,
       "theme": "人才与组织变革",
       "secondary": "AI治理与组织模式",
+      "secondaryDefinition": "评估企业是否建立与AI战略相匹配的组织架构、决策机制与治理体系，明确业务、数据、模型、平台及风险管理等相关职责分工。",
       "dimension": "角色职责分工",
       "question": "企业是否明确AI项目中业务、数据、模型、平台、法务、风控和人工复核等角色职责？",
       "levels": [
@@ -693,20 +703,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "战略部",
       "roles": [
-        "战略部/PMO",
-        "业务负责人",
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "数据治理/CDAO",
-        "法务/合规/风控"
+        "战略部"
       ]
     },
     {
-      "id": "q-030",
+      "id": "v3-q-031",
+      "sourceRow": 32,
       "theme": "人才与组织变革",
       "secondary": "AI人才能力建设",
+      "secondaryDefinition": "评估企业是否规划企业AI 战略相匹配的AI 人才与技能图谱，建立系统化的人才发展体系，提升全体员工利用AI 工具解决问题、提升效率的素养与专业技能",
       "dimension": "培训与发展",
       "question": "是否有结构化培训项目或学习路径，提升员工AI使用、负责任AI和伦理决策能力？",
       "levels": [
@@ -718,16 +725,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "HR与组织发展",
       "roles": [
-        "业务负责人",
-        "HR/组织发展",
-        "AI负责人/AI团队"
+        "HR与组织发展"
       ]
     },
     {
-      "id": "q-031",
+      "id": "v3-q-032",
+      "sourceRow": 33,
       "theme": "人才与组织变革",
       "secondary": "AI人才能力建设",
+      "secondaryDefinition": "评估企业是否规划企业AI 战略相匹配的AI 人才与技能图谱，建立系统化的人才发展体系，提升全体员工利用AI 工具解决问题、提升效率的素养与专业技能",
       "dimension": "治理意识与对齐",
       "question": "如何确保利益相关方接受公平、隐私、问责和合规等治理原则培训，并形成一致认知？",
       "levels": [
@@ -739,16 +747,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "HR与组织发展",
       "roles": [
-        "财务",
-        "AI负责人/AI团队",
-        "法务/合规/风控"
+        "HR与组织发展"
       ]
     },
     {
-      "id": "q-032",
+      "id": "v3-q-033",
+      "sourceRow": 34,
       "theme": "人才与组织变革",
       "secondary": "AI人才能力建设",
+      "secondaryDefinition": "评估企业是否规划企业AI 战略相匹配的AI 人才与技能图谱，建立系统化的人才发展体系，提升全体员工利用AI 工具解决问题、提升效率的素养与专业技能",
       "dimension": "AI人才与技能图谱",
       "question": "企业是否建立与AI战略匹配的人才与技能图谱，明确不同岗位所需的AI能力要求？",
       "levels": [
@@ -760,16 +769,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "HR与组织发展",
       "roles": [
-        "战略部/PMO",
-        "HR/组织发展",
-        "AI负责人/AI团队"
+        "HR与组织发展"
       ]
     },
     {
-      "id": "q-033",
+      "id": "v3-q-034",
+      "sourceRow": 35,
       "theme": "人才与组织变革",
       "secondary": "AI人才能力建设",
+      "secondaryDefinition": "评估企业是否具备系统化AI人才培养机制，包括AI通识培训、业务人员AI应用能力、数据与模型专业能力、Prompt/RAG/LLMOps等进阶技能，以及能力认证机制。",
       "dimension": "全员AI素养提升",
       "question": "企业是否推动全体员工利用AI工具解决问题和提升工作效率的基础素养？",
       "levels": [
@@ -781,16 +791,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "HR与组织发展",
       "roles": [
-        "业务负责人",
-        "HR/组织发展",
-        "AI负责人/AI团队"
+        "HR与组织发展"
       ]
     },
     {
-      "id": "q-034",
+      "id": "v3-q-035",
+      "sourceRow": 36,
       "theme": "人才与组织变革",
       "secondary": "变革管理与AI文化",
+      "secondaryDefinition": "评估企业是否营造鼓励实验、拥抱变革、人机协同的组织文化，系统地设计和运营AI文化项目（如AI创新大赛、先锋计划、技术开放日等），设计有效的激励机制与绩效导向，推动AI在工作中的广泛应用、创新与共享。",
       "dimension": "变革管理",
       "question": "是否有变革管理框架或支持机制，帮助团队有效且可持续地采用AI系统？",
       "levels": [
@@ -802,16 +813,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "战略部",
       "roles": [
-        "业务负责人",
-        "HR/组织发展",
-        "AI负责人/AI团队"
+        "战略部"
       ]
     },
     {
-      "id": "q-035",
+      "id": "v3-q-036",
+      "sourceRow": 37,
       "theme": "人才与组织变革",
       "secondary": "变革管理与AI文化",
+      "secondaryDefinition": "评估企业是否营造鼓励实验、拥抱变革、人机协同的组织文化，系统地设计和运营AI文化项目（如AI创新大赛、先锋计划、技术开放日等），设计有效的激励机制与绩效导向，推动AI在工作中的广泛应用、创新与共享。",
       "dimension": "AI文化项目与创新机制",
       "question": "企业是否系统设计和运营AI文化项目，例如AI创新大赛、先锋计划、技术开放日等？",
       "levels": [
@@ -823,17 +835,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "AI应用与模型团队",
       "roles": [
-        "业务负责人",
-        "HR/组织发展",
-        "AI负责人/AI团队",
-        "采购/生态"
+        "AI应用与模型团队"
       ]
     },
     {
-      "id": "q-036",
+      "id": "v3-q-037",
+      "sourceRow": 38,
       "theme": "人才与组织变革",
       "secondary": "变革管理与AI文化",
+      "secondaryDefinition": "评估企业是否营造鼓励实验、拥抱变革、人机协同的组织文化，系统地设计和运营AI文化项目（如AI创新大赛、先锋计划、技术开放日等），设计有效的激励机制与绩效导向，推动AI在工作中的广泛应用、创新与共享。",
       "dimension": "激励机制与绩效导向",
       "question": "企业是否设计与AI应用相关的激励机制和绩效目标，推动员工主动使用和创新？",
       "levels": [
@@ -845,16 +857,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "HR与组织发展",
       "roles": [
-        "业务负责人",
-        "HR/组织发展",
-        "AI负责人/AI团队"
+        "HR与组织发展"
       ]
     },
     {
-      "id": "q-037",
+      "id": "v3-q-038",
+      "sourceRow": 39,
       "theme": "人才与组织变革",
       "secondary": "人机协作与工作流重塑",
+      "secondaryDefinition": "评估企业是否系统化整合与部署AI 工具，将AI能力嵌入日常工作流程，帮助员工适应新的“人机协作”工作模式，确保AI 能实质性地提升个人与团队的工作效能",
       "dimension": "AI工具嵌入与工作流整合",
       "question": "企业是否将AI工具和能力系统化地嵌入日常工作流程和业务系统？",
       "levels": [
@@ -866,18 +879,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "业务负责人",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "数据治理/CDAO",
-        "产品负责人"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-038",
+      "id": "v3-q-039",
+      "sourceRow": 40,
       "theme": "人才与组织变革",
       "secondary": "人机协作与工作流重塑",
+      "secondaryDefinition": "评估企业是否系统化整合与部署AI 工具，将AI能力嵌入日常工作流程，帮助员工适应新的“人机协作”工作模式，确保AI 能实质性地提升个人与团队的工作效能",
       "dimension": "人机协作模式适应",
       "question": "企业是否帮助员工理解和适应\"人机协作\"的新工作模式？",
       "levels": [
@@ -889,16 +901,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "HR与组织发展",
       "roles": [
-        "业务负责人",
-        "HR/组织发展",
-        "AI负责人/AI团队"
+        "HR与组织发展"
       ]
     },
     {
-      "id": "q-039",
+      "id": "v3-q-040",
+      "sourceRow": 41,
       "theme": "人才与组织变革",
       "secondary": "人机协作与工作流重塑",
+      "secondaryDefinition": "评估企业是否系统化整合与部署AI 工具，将AI能力嵌入日常工作流程，帮助员工适应新的“人机协作”工作模式，确保AI 能实质性地提升个人与团队的工作效能",
       "dimension": "工作效能提升度量",
       "question": "企业是否衡量AI工具嵌入后对个人和团队工作效能的实际提升效果？",
       "levels": [
@@ -910,17 +923,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "战略部/PMO",
-        "业务负责人",
-        "AI负责人/AI团队",
-        "产品负责人"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-040",
+      "id": "v3-q-041",
+      "sourceRow": 42,
       "theme": "可信AI治理",
       "secondary": "风险分级与准入",
+      "secondaryDefinition": "评估企业是否能够按照AI场景的业务影响、合规要求、数据敏感度、模型自主性和潜在风险进行分级管理，并建立准入标准、上线审批和禁用边界。",
       "dimension": "风险识别与管理",
       "question": "是否有正式流程或框架，用于识别、分类和评估跨项目、跨业务职能的AI风险？",
       "levels": [
@@ -932,17 +945,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "法务合规与安全风控",
       "roles": [
-        "业务负责人",
-        "数据治理/CDAO",
-        "法务/合规/风控",
-        "AI治理委员会/ESG"
+        "法务合规与安全风控"
       ]
     },
     {
-      "id": "q-041",
+      "id": "v3-q-042",
+      "sourceRow": 43,
       "theme": "可信AI治理",
       "secondary": "风险分级与准入",
+      "secondaryDefinition": "评估企业是否能够按照AI场景的业务影响、合规要求、数据敏感度、模型自主性和潜在风险进行分级管理，并建立准入标准、上线审批和禁用边界。",
       "dimension": "风险准入控制",
       "question": "企业是否根据AI场景风险等级建立差异化准入、审批和上线控制要求？",
       "levels": [
@@ -954,19 +967,19 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "法务合规与安全风控",
       "roles": [
-        "业务负责人",
-        "数据治理/CDAO",
-        "法务/合规/风控",
-        "AI治理委员会/ESG"
+        "法务合规与安全风控"
       ]
     },
     {
-      "id": "q-042",
+      "id": "v3-q-043",
+      "sourceRow": 44,
       "theme": "可信AI治理",
       "secondary": "安全隐私与合规",
+      "secondaryDefinition": "评估企业是否在AI应用中落实数据隐私、信息安全、知识产权、版权、模型安全、第三方模型合规、跨境合规和行业监管要求。",
       "dimension": "负责任设计与伦理开发",
-      "question": "是否将公平、隐私、透明和问责等伦理原则纳入AI设计与开发生命周期？",
+      "question": "企业是否将公平、透明、可解释、问责和隐私等负责任AI原则嵌入AI设计、开发、测试、部署和运行全生命周期？",
       "levels": [
         "没有正式伦理指南或流程嵌入AI开发。",
         "对伦理原则有基础认知，但在设计流程中的应用有限且较临时。",
@@ -976,19 +989,19 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "法务合规与安全风控",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "产品负责人",
-        "法务/合规/风控"
+        "法务合规与安全风控"
       ]
     },
     {
-      "id": "q-043",
+      "id": "v3-q-044",
+      "sourceRow": 45,
       "theme": "可信AI治理",
       "secondary": "安全隐私与合规",
+      "secondaryDefinition": "评估企业是否在AI应用中落实数据隐私、信息安全、知识产权、版权、模型安全、第三方模型合规、跨境合规和行业监管要求。",
       "dimension": "数据隐私保护",
-      "question": "AI应用是否对个人信息、敏感数据和商业机密实施隐私保护与合规控制？",
+      "question": "企业是否对AI应用涉及的个人信息、敏感数据和商业机密实施分类分级、最小权限、脱敏加密、使用留痕和合规审计？",
       "levels": [
         "未对AI涉及的数据隐私和敏感信息进行专门控制。",
         "仅有基础权限或脱敏措施，覆盖有限且执行不稳定。",
@@ -998,21 +1011,19 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "法务合规与安全风控",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "数据治理/CDAO",
-        "法务/合规/风控",
-        "安全/隐私"
+        "法务合规与安全风控"
       ]
     },
     {
-      "id": "q-044",
+      "id": "v3-q-045",
+      "sourceRow": 46,
       "theme": "可信AI治理",
       "secondary": "安全隐私与合规",
-      "dimension": "模型与内容合规",
-      "question": "企业是否管理AI模型、训练数据、生成内容涉及的版权、知识产权和合规风险？",
+      "secondaryDefinition": "评估企业是否在AI应用中落实数据隐私、信息安全、知识产权、版权、模型安全、第三方模型合规、跨境合规和行业监管要求。",
+      "dimension": "知识产权与生成内容合规",
+      "question": "企业是否对模型来源、训练数据和生成内容涉及的版权、知识产权、内容责任及使用许可进行审查和持续管理？",
       "levels": [
         "未系统管理模型、数据和生成内容的版权或知识产权风险。",
         "仅在个别采购或内容发布环节进行人工检查。",
@@ -1022,19 +1033,19 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "法务合规与安全风控",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "法务/合规/风控",
-        "采购/生态"
+        "法务合规与安全风控"
       ]
     },
     {
-      "id": "q-045",
+      "id": "v3-q-046",
+      "sourceRow": 47,
       "theme": "可信AI治理",
       "secondary": "安全隐私与合规",
-      "dimension": "第三方模型合规",
-      "question": "企业是否对第三方模型、API、插件和AI工具进行准入审查和持续风险管理？",
+      "secondaryDefinition": "评估企业是否在AI应用中落实数据隐私、信息安全、知识产权、版权、模型安全、第三方模型合规、跨境合规和行业监管要求。",
+      "dimension": "第三方AI准入与持续治理",
+      "question": "企业是否对第三方模型、API、插件和AI工具实施准入评估、合同约束、数据流向审查、变更复审和持续风险监控？",
       "levels": [
         "未对第三方AI工具或模型进行统一审查。",
         "仅在采购阶段进行基础审查，缺少持续管理。",
@@ -1044,20 +1055,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "法务合规与安全风控",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "法务/合规/风控",
-        "安全/隐私",
-        "采购/生态",
-        "AI治理委员会/ESG"
+        "法务合规与安全风控"
       ]
     },
     {
-      "id": "q-046",
+      "id": "v3-q-047",
+      "sourceRow": 48,
       "theme": "可信AI治理",
       "secondary": "回路与责任机制",
+      "secondaryDefinition": "评估企业是否明确AI输出、人工介入、人工复核、异常纠错、责任归属和问责机制，确保AI决策和使用过程形成责任闭环。",
       "dimension": "人在回路监督",
       "question": "是否有明确治理政策，规定何时需要人工介入、如何记录决策，以及AI输出异常时如何升级处理？",
       "levels": [
@@ -1069,17 +1077,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "法务合规与安全风控",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "法务/合规/风控",
-        "AI治理委员会/ESG"
+        "法务合规与安全风控"
       ]
     },
     {
-      "id": "q-047",
+      "id": "v3-q-048",
+      "sourceRow": 49,
       "theme": "可信AI治理",
       "secondary": "回路与责任机制",
+      "secondaryDefinition": "评估企业是否明确AI输出、人工介入、人工复核、异常纠错、责任归属和问责机制，确保AI决策和使用过程形成责任闭环。",
       "dimension": "人工复核机制",
       "question": "高风险或关键AI输出是否建立人工复核机制和复核标准？",
       "levels": [
@@ -1091,16 +1099,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "法务/合规/风控"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-048",
+      "id": "v3-q-049",
+      "sourceRow": 50,
       "theme": "可信AI治理",
       "secondary": "监控审计与事件响应",
+      "secondaryDefinition": "评估企业是否对AI系统进行持续监控、审计留痕、异常告警、模型漂移检测、事件响应、降级回滚和复盘整改。",
       "dimension": "监控、保障与合规",
       "question": "AI部署后，是否持续监控模型性能、漂移、数据质量和实际影响？",
       "levels": [
@@ -1112,19 +1121,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "AI平台/平台团队",
-        "法务/合规/风控",
-        "安全/隐私"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-049",
+      "id": "v3-q-050",
+      "sourceRow": 51,
       "theme": "可信AI治理",
       "secondary": "监控审计与事件响应",
+      "secondaryDefinition": "评估企业是否对AI系统进行持续监控、审计留痕、异常告警、模型漂移检测、事件响应、降级回滚和复盘整改。",
       "dimension": "生成式AI质量、安全与治理",
       "question": "是否具备强控制机制管理AI变更、降低风险并保障生产稳定性？",
       "levels": [
@@ -1136,19 +1143,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "AI平台/平台团队",
-        "法务/合规/风控",
-        "安全/隐私"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-050",
+      "id": "v3-q-051",
+      "sourceRow": 52,
       "theme": "可信AI治理",
       "secondary": "监控审计与事件响应",
+      "secondaryDefinition": "评估企业是否对AI系统进行持续监控、审计留痕、异常告警、模型漂移检测、事件响应、降级回滚和复盘整改。",
       "dimension": "事件复盘整改",
       "question": "AI风险事件或质量事故发生后，是否有复盘、整改和防复发机制？",
       "levels": [
@@ -1160,18 +1165,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "法务合规与安全风控",
       "roles": [
-        "业务负责人",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "法务/合规/风控",
-        "AI治理委员会/ESG"
+        "法务合规与安全风控"
       ]
     },
     {
-      "id": "q-051",
+      "id": "v3-q-052",
+      "sourceRow": 53,
       "theme": "AI技术、架构与生态",
       "secondary": "AI基础设施与资源管理",
+      "secondaryDefinition": "评估企业是否建立面向规模化AI应用的算力与基础设施管理体系，具备资源规划、供给保障、成本治理、高可用和弹性扩展能力，能够支撑企业级AI能力的长期稳定运营。",
       "dimension": "算力资源规划",
       "question": "企业是否根据AI战略和场景需求，制定中长期算力和基础设施资源规划？",
       "levels": [
@@ -1183,17 +1187,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "IT架构与基础设施",
       "roles": [
-        "战略部/PMO",
-        "财务",
-        "IT/架构/云平台",
-        "AI平台/平台团队"
+        "IT架构与基础设施"
       ]
     },
     {
-      "id": "q-052",
+      "id": "v3-q-053",
+      "sourceRow": 54,
       "theme": "AI技术、架构与生态",
       "secondary": "AI基础设施与资源管理",
+      "secondaryDefinition": "评估企业是否建立面向规模化AI应用的算力与基础设施管理体系，具备资源规划、供给保障、成本治理、高可用和弹性扩展能力，能够支撑企业级AI能力的长期稳定运营。",
       "dimension": "资源供给与弹性扩展",
       "question": "AI基础设施是否具备满足业务增长和峰值需求的弹性扩展和资源供给能力？",
       "levels": [
@@ -1205,16 +1209,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "IT架构与基础设施",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI平台/平台团队"
+        "IT架构与基础设施"
       ]
     },
     {
-      "id": "q-053",
+      "id": "v3-q-054",
+      "sourceRow": 55,
       "theme": "AI技术、架构与生态",
       "secondary": "AI基础设施与资源管理",
+      "secondaryDefinition": "评估企业是否建立面向规模化AI应用的算力与基础设施管理体系，具备资源规划、供给保障、成本治理、高可用和弹性扩展能力，能够支撑企业级AI能力的长期稳定运营。",
       "dimension": "基础设施成本治理",
       "question": "企业是否对AI基础设施的算力、存储、网络和云服务成本进行持续监控和优化？",
       "levels": [
@@ -1226,16 +1231,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "IT架构与基础设施",
       "roles": [
-        "财务",
-        "IT/架构/云平台",
-        "AI平台/平台团队"
+        "IT架构与基础设施"
       ]
     },
     {
-      "id": "q-054",
+      "id": "v3-q-055",
+      "sourceRow": 56,
       "theme": "AI技术、架构与生态",
       "secondary": "AI基础设施与资源管理",
+      "secondaryDefinition": "评估企业是否建立面向规模化AI应用的算力与基础设施管理体系，具备资源规划、供给保障、成本治理、高可用和弹性扩展能力，能够支撑企业级AI能力的长期稳定运营。",
       "dimension": "高可用与运维保障",
       "question": "AI基础设施是否具备高可用、故障自愈、监控告警和运维保障能力？",
       "levels": [
@@ -1247,18 +1253,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "IT架构与基础设施",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI平台/平台团队",
-        "法务/合规/风控",
-        "安全/隐私"
+        "IT架构与基础设施"
       ]
     },
     {
-      "id": "q-055",
+      "id": "v3-q-056",
+      "sourceRow": 57,
       "theme": "AI技术、架构与生态",
       "secondary": "AI平台与架构",
+      "secondaryDefinition": "评估企业是否建立统一、稳定、可扩展的AI技术平台和参考架构，支持模型开发、训练、推理、部署、API调用、系统集成、高可用和安全运行。",
       "dimension": "可扩展AI平台赋能",
       "question": "高级AI开发是否使用企业级平台？",
       "levels": [
@@ -1270,18 +1275,18 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "AI平台/平台团队"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-056",
+      "id": "v3-q-057",
+      "sourceRow": 58,
       "theme": "AI技术、架构与生态",
       "secondary": "AI平台与架构",
-      "dimension": "生产可扩展性与成本优化",
+      "secondaryDefinition": "评估企业是否建立统一、稳定、可扩展的AI技术平台和参考架构，支持模型开发、训练、推理、部署、API调用、系统集成、高可用和安全运行。",
+      "dimension": "平台安全、访问与合规治理",
       "question": "如何管理平台级安全、访问控制、血缘和合规，以确保规模化AI开发可控？",
       "levels": [
         "没有正式的平台级安全、访问控制或合规流程。",
@@ -1292,19 +1297,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI平台/平台团队",
-        "数据治理/CDAO",
-        "法务/合规/风控",
-        "安全/隐私"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-057",
+      "id": "v3-q-058",
+      "sourceRow": 59,
       "theme": "AI技术、架构与生态",
       "secondary": "AI平台与架构",
+      "secondaryDefinition": "评估企业是否建立统一、稳定、可扩展的AI技术平台和参考架构，支持模型开发、训练、推理、部署、API调用、系统集成、高可用和安全运行。",
       "dimension": "参考架构",
       "question": "企业是否建立统一AI参考架构，指导不同场景的开发、集成、部署和运行？",
       "levels": [
@@ -1316,19 +1319,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "IT架构与基础设施",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "AI平台/平台团队",
-        "法务/合规/风控",
-        "安全/隐私"
+        "IT架构与基础设施"
       ]
     },
     {
-      "id": "q-058",
+      "id": "v3-q-059",
+      "sourceRow": 60,
       "theme": "AI技术、架构与生态",
       "secondary": "AI平台与架构",
+      "secondaryDefinition": "评估企业是否建立统一、稳定、可扩展的AI技术平台和参考架构，支持模型开发、训练、推理、部署、API调用、系统集成、高可用和安全运行。",
       "dimension": "高可用与韧性",
       "question": "AI平台和关键AI应用是否具备高可用、容灾、降级和恢复能力？",
       "levels": [
@@ -1340,18 +1341,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI平台/平台团队",
-        "法务/合规/风控",
-        "安全/隐私"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-059",
+      "id": "v3-q-060",
+      "sourceRow": 61,
       "theme": "AI技术、架构与生态",
       "secondary": "模型与智能工具链",
+      "secondaryDefinition": "评估企业是否具备模型选型、模型评估、提示词工程、RAG、向量数据库、智能体编排、工具调用、模型适配和模型效果优化能力。",
       "dimension": "基础模型选择与治理",
       "question": "如何针对不同业务用例选择、评估和治理基础模型，例如LLM和多模态模型？",
       "levels": [
@@ -1363,18 +1363,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI应用与模型团队",
       "roles": [
-        "业务负责人",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "法务/合规/风控",
-        "采购/生态"
+        "AI应用与模型团队"
       ]
     },
     {
-      "id": "q-060",
+      "id": "v3-q-061",
+      "sourceRow": 62,
       "theme": "AI技术、架构与生态",
       "secondary": "模型与智能工具链",
+      "secondaryDefinition": "评估企业是否具备模型选型、模型评估、提示词工程、RAG、向量数据库、智能体编排、工具调用、模型适配和模型效果优化能力。",
       "dimension": "智能工具链能力",
       "question": "企业是否具备RAG、向量数据库、PromptOps、工具调用和智能体编排能力？",
       "levels": [
@@ -1386,17 +1385,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI应用与模型团队",
       "roles": [
-        "业务负责人",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "数据治理/CDAO"
+        "AI应用与模型团队"
       ]
     },
     {
-      "id": "q-061",
+      "id": "v3-q-062",
+      "sourceRow": 63,
       "theme": "AI技术、架构与生态",
       "secondary": "模型与智能工具链",
+      "secondaryDefinition": "评估企业是否具备模型选型、模型评估、提示词工程、RAG、向量数据库、智能体编排、工具调用、模型适配和模型效果优化能力。",
       "dimension": "模型评估基准",
       "question": "企业是否建立模型效果、安全性、稳定性和成本的评估基准与测试集？",
       "levels": [
@@ -1408,17 +1407,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI应用与模型团队",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "数据治理/CDAO",
-        "法务/合规/风控"
+        "AI应用与模型团队"
       ]
     },
     {
-      "id": "q-062",
+      "id": "v3-q-063",
+      "sourceRow": 64,
       "theme": "AI技术、架构与生态",
       "secondary": "MLOps/LLMOps",
+      "secondaryDefinition": "评估企业是否建立AI工程化运行机制，包括模型版本管理、数据/提示词/知识库版本管理、CI/CD、自动化部署、监控告警、灰度发布、回滚和持续优化。",
       "dimension": "LLMOps成熟度",
       "question": "如何运行化管理基础模型，包括监控、版本管理、风险控制和跨职能对齐？",
       "levels": [
@@ -1430,19 +1429,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "AI平台/平台团队",
-        "法务/合规/风控",
-        "安全/隐私"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-063",
+      "id": "v3-q-064",
+      "sourceRow": 65,
       "theme": "AI技术、架构与生态",
       "secondary": "MLOps/LLMOps",
+      "secondaryDefinition": "评估企业是否建立AI工程化运行机制，包括模型版本管理、数据/提示词/知识库版本管理、CI/CD、自动化部署、监控告警、灰度发布、回滚和持续优化。",
       "dimension": "AI SDLC与交付",
       "question": "AI部署是否自动化且可重复，例如AI场景下的CI/CD？",
       "levels": [
@@ -1454,17 +1451,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "AI平台/平台团队"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-064",
+      "id": "v3-q-065",
+      "sourceRow": 66,
       "theme": "AI技术、架构与生态",
       "secondary": "MLOps/LLMOps",
+      "secondaryDefinition": "评估企业是否建立AI工程化运行机制，包括模型版本管理、数据/提示词/知识库版本管理、CI/CD、自动化部署、监控告警、灰度发布、回滚和持续优化。",
       "dimension": "模型部署与运行优化",
       "question": "AI解决方案能否随着业务需求变化顺畅上线、更新和扩展？",
       "levels": [
@@ -1476,17 +1473,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "业务负责人",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "AI平台/平台团队"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-065",
+      "id": "v3-q-066",
+      "sourceRow": 67,
       "theme": "AI技术、架构与生态",
       "secondary": "MLOps/LLMOps",
+      "secondaryDefinition": "评估企业是否建立AI工程化运行机制，包括模型版本管理、数据/提示词/知识库版本管理、CI/CD、自动化部署、监控告警、灰度发布、回滚和持续优化。",
       "dimension": "版本与配置管理",
       "question": "企业是否对模型、Prompt、知识库、数据集和配置进行统一版本管理？",
       "levels": [
@@ -1498,18 +1495,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "AI平台/平台团队",
-        "数据治理/CDAO"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-066",
+      "id": "v3-q-067",
+      "sourceRow": 68,
       "theme": "AI技术、架构与生态",
       "secondary": "技术选型与生态管理",
+      "secondaryDefinition": "评估企业是否具备自建、采购、定制和混合方案的技术选型机制，并能够管理模型供应商、云平台、开源生态、第三方工具和技术合作伙伴。",
       "dimension": "方案模式与复用",
       "question": "团队如何访问、贡献和治理共享AI框架，以确保项目间一致性、可扩展性和对齐？",
       "levels": [
@@ -1521,17 +1517,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "业务负责人",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "AI平台/平台团队"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-067",
+      "id": "v3-q-068",
+      "sourceRow": 69,
       "theme": "AI技术、架构与生态",
       "secondary": "技术选型与生态管理",
+      "secondaryDefinition": "评估企业是否具备自建、采购、定制和混合方案的技术选型机制，并能够管理模型供应商、云平台、开源生态、第三方工具和技术合作伙伴。",
       "dimension": "模型选择与适配策略",
       "question": "是否会根据业务问题，持续做出“自建、采购或定制”的科学选择？",
       "levels": [
@@ -1543,17 +1539,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "AI应用与模型团队",
       "roles": [
-        "业务负责人",
-        "财务",
-        "IT/架构/云平台",
-        "AI负责人/AI团队"
+        "AI应用与模型团队"
       ]
     },
     {
-      "id": "q-068",
+      "id": "v3-q-069",
+      "sourceRow": 70,
       "theme": "AI技术、架构与生态",
       "secondary": "技术选型与生态管理",
+      "secondaryDefinition": "评估企业是否具备自建、采购、定制和混合方案的技术选型机制，并能够管理模型供应商、云平台、开源生态、第三方工具和技术合作伙伴。",
       "dimension": "开源与供应商治理",
       "question": "企业是否对开源模型、开源组件、商业模型和供应商服务进行统一治理？",
       "levels": [
@@ -1565,19 +1561,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "IT架构与基础设施",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "法务/合规/风控",
-        "安全/隐私",
-        "采购/生态"
+        "IT架构与基础设施"
       ]
     },
     {
-      "id": "q-069",
+      "id": "v3-q-070",
+      "sourceRow": 71,
       "theme": "数据与知识库治理",
       "secondary": "数据治理与质量",
+      "secondaryDefinition": "评估企业是否建立覆盖数据全生命周期的治理体系，包括统一数据标准、指标口径、数据质量规则和AI-ready数据集，保障结构化与非结构化数据的准确性、完整性、一致性和及时性，并确保数据资产可持续地支撑AI应用发展。",
       "dimension": "平台基础",
       "question": "核心数据平台是否能够为全企业提供稳定、可扩展、高可用的数据访问？",
       "levels": [
@@ -1589,17 +1583,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "IT架构与基础设施",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI平台/平台团队",
-        "数据治理/CDAO"
+        "IT架构与基础设施"
       ]
     },
     {
-      "id": "q-070",
+      "id": "v3-q-071",
+      "sourceRow": 72,
       "theme": "数据与知识库治理",
       "secondary": "数据治理与质量",
+      "secondaryDefinition": "评估企业是否建立统一数据标准、指标口径、数据质量规则和AI-ready数据集，并保障结构化与非结构化数据的准确性、完整性、一致性和及时性。",
       "dimension": "数据质量与标准",
       "question": "结构化和非结构化数据是否已为高价值AI用例做好准备？数据质量问题是否影响AI部署？",
       "levels": [
@@ -1611,17 +1605,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "数据治理团队",
       "roles": [
-        "业务负责人",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "数据治理/CDAO"
+        "数据治理团队"
       ]
     },
     {
-      "id": "q-071",
+      "id": "v3-q-072",
+      "sourceRow": 73,
       "theme": "数据与知识库治理",
       "secondary": "数据治理与质量",
+      "secondaryDefinition": "评估企业是否建立统一数据标准、指标口径、数据质量规则和AI-ready数据集，并保障结构化与非结构化数据的准确性、完整性、一致性和及时性。",
       "dimension": "数据可观测性",
       "question": "是否能够有效监控数据管道中的数据健康状态，例如新鲜度、完整性、准确性和漂移？",
       "levels": [
@@ -1633,17 +1627,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "数据治理团队",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI平台/平台团队",
-        "数据治理/CDAO"
+        "数据治理团队"
       ]
     },
     {
-      "id": "q-072",
+      "id": "v3-q-073",
+      "sourceRow": 74,
       "theme": "数据与知识库治理",
       "secondary": "数据治理与质量",
+      "secondaryDefinition": "评估企业是否建立统一数据标准、指标口径、数据质量规则和AI-ready数据集，并保障结构化与非结构化数据的准确性、完整性、一致性和及时性。",
       "dimension": "数据管道与特征工程",
       "question": "数据系统能否在业务扩展时可靠处理增长的数据量，并同时支持模型开发和实时决策？",
       "levels": [
@@ -1655,18 +1649,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "业务负责人",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "AI平台/平台团队",
-        "数据治理/CDAO"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-073",
+      "id": "v3-q-074",
+      "sourceRow": 75,
       "theme": "数据与知识库治理",
       "secondary": "数据治理与质量",
+      "secondaryDefinition": "评估企业是否建立统一数据标准、指标口径、数据质量规则和AI-ready数据集，并保障结构化与非结构化数据的准确性、完整性、一致性和及时性。",
       "dimension": "数据标准与口径",
       "question": "企业是否建立统一的数据标准、指标口径和业务语义定义？",
       "levels": [
@@ -1678,16 +1671,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "数据治理团队",
       "roles": [
-        "业务负责人",
-        "IT/架构/云平台",
-        "数据治理/CDAO"
+        "数据治理团队"
       ]
     },
     {
-      "id": "q-074",
+      "id": "v3-q-075",
+      "sourceRow": 76,
       "theme": "数据与知识库治理",
       "secondary": "数据治理与质量",
+      "secondaryDefinition": "评估企业是否建立统一数据标准、指标口径、数据质量规则和AI-ready数据集，并保障结构化与非结构化数据的准确性、完整性、一致性和及时性。",
       "dimension": "非结构化数据质量",
       "question": "企业是否对文档、图片、音频、视频、日志等非结构化数据建立质量管理机制？",
       "levels": [
@@ -1699,16 +1693,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "数据治理团队",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "数据治理/CDAO"
+        "数据治理团队"
       ]
     },
     {
-      "id": "q-075",
+      "id": "v3-q-076",
+      "sourceRow": 77,
       "theme": "数据与知识库治理",
-      "secondary": "数据安全与访问权限",
+      "secondary": "数据集成、元数据与知识血缘",
+      "secondaryDefinition": "评估企业是否建立标准化的数据集成、元数据管理和知识血缘追踪机制，确保数据与知识能够被可靠发现、连接、复用、追溯并支持AI应用。",
       "dimension": "数据集成",
       "question": "系统和数据源是否通过标准化接口、共享数据模型或API实现有效集成？",
       "levels": [
@@ -1720,17 +1715,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "IT架构与基础设施",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI平台/平台团队",
-        "数据治理/CDAO"
+        "IT架构与基础设施"
       ]
     },
     {
-      "id": "q-076",
+      "id": "v3-q-077",
+      "sourceRow": 78,
       "theme": "数据与知识库治理",
-      "secondary": "数据安全与访问权限",
+      "secondary": "数据集成、元数据与知识血缘",
+      "secondaryDefinition": "评估企业是否建立数据和知识访问权限、分级授权、脱敏加密、审计留痕、数据血缘、知识来源追踪和合规控制机制。",
       "dimension": "元数据激活",
       "question": "元数据是否被有效用于支持AI/ML用例，例如特征发现、模型监控和数据准备度评估？",
       "levels": [
@@ -1742,17 +1737,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "数据治理团队",
       "roles": [
-        "HR/组织发展",
-        "AI负责人/AI团队",
-        "AI平台/平台团队",
-        "数据治理/CDAO"
+        "数据治理团队"
       ]
     },
     {
-      "id": "q-077",
+      "id": "v3-q-078",
+      "sourceRow": 79,
       "theme": "数据与知识库治理",
-      "secondary": "数据安全与访问权限",
+      "secondary": "数据集成、元数据与知识血缘",
+      "secondaryDefinition": "评估企业是否建立数据和知识访问权限、分级授权、脱敏加密、审计留痕、数据血缘、知识来源追踪和合规控制机制。",
       "dimension": "知识来源追踪",
       "question": "企业是否能够追踪知识内容的来源、版本、更新记录和使用情况？",
       "levels": [
@@ -1764,17 +1759,61 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "数据治理团队",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "数据治理/CDAO",
-        "法务/合规/风控"
+        "数据治理团队"
       ]
     },
     {
-      "id": "q-078",
+      "id": "v3-q-079",
+      "sourceRow": 80,
+      "theme": "数据与知识库治理",
+      "secondary": "数据访问安全与权限控制",
+      "secondaryDefinition": "评估企业是否对AI使用的数据和知识实施分类分级、最小权限、脱敏加密、访问审计和异常处置，确保敏感信息在全生命周期内得到保护。",
+      "dimension": "数据分级与访问控制",
+      "question": "企业是否根据数据敏感等级和使用场景实施分类分级、最小权限、脱敏、加密和授权复核？",
+      "levels": [
+        "未进行数据分类分级，数据和知识访问缺少明确的权限、脱敏或加密控制。",
+        "仅对少量敏感数据设置基础权限或脱敏措施，授权和复核主要依赖人工。",
+        "已建立分类分级和访问控制标准，但覆盖范围、执行一致性或定期复核仍不完整。",
+        "主要数据和知识资产已实施分级授权、最小权限、脱敏加密和定期权限复核。",
+        "访问控制体系成熟，能够基于身份、场景和风险动态授权，并自动执行保护、复核和策略优化。"
+      ],
+      "necessity": "强",
+      "weight": 5,
+      "primaryAssessor": "数据治理团队",
+      "roles": [
+        "数据治理团队"
+      ]
+    },
+    {
+      "id": "v3-q-080",
+      "sourceRow": 81,
+      "theme": "数据与知识库治理",
+      "secondary": "数据访问安全与权限控制",
+      "secondaryDefinition": "评估企业是否对AI使用的数据和知识实施分类分级、最小权限、脱敏加密、访问审计和异常处置，确保敏感信息在全生命周期内得到保护。",
+      "dimension": "数据访问审计与异常处置",
+      "question": "企业是否持续记录和审计数据访问行为，并对越权访问、异常调用和敏感数据泄露风险进行告警与处置？",
+      "levels": [
+        "不记录数据访问行为，越权访问、异常调用或敏感数据泄露无法被及时发现和追溯。",
+        "部分系统保留访问日志，仅在事件发生后进行人工检查，缺少统一告警和处置流程。",
+        "主要系统具备访问日志和基础告警，但审计范围、调查处置和责任闭环执行不一致。",
+        "已建立统一的访问审计、异常告警、调查处置和责任闭环，覆盖主要数据与知识资产。",
+        "能够实时识别高风险访问，自动触发阻断、升级和审计证据留存，并持续优化检测规则。"
+      ],
+      "necessity": "强",
+      "weight": 5,
+      "primaryAssessor": "法务合规与安全风控",
+      "roles": [
+        "法务合规与安全风控"
+      ]
+    },
+    {
+      "id": "v3-q-081",
+      "sourceRow": 82,
       "theme": "数据与知识库治理",
       "secondary": "知识资产建设与动态更新",
+      "secondaryDefinition": "评估企业是否具备将文档、流程、经验、规则和业务知识进行采集、清洗、结构化、标签化、切片、向量化和持续更新的能力。",
       "dimension": "知识加工与更新机制",
       "question": "企业是否具备知识采集、清洗、结构化、切片、向量化和持续更新机制？",
       "levels": [
@@ -1786,18 +1825,19 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI平台工程团队",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "数据治理/CDAO"
+        "AI平台工程团队"
       ]
     },
     {
-      "id": "q-079",
+      "id": "v3-q-082",
+      "sourceRow": 83,
       "theme": "数据与知识库治理",
       "secondary": "知识资产建设与动态更新",
-      "dimension": "知识采集范围",
-      "question": "企业是否系统采集业务流程、制度规范、专家经验、项目文档和客户反馈等知识来源？",
+      "secondaryDefinition": "评估企业是否具备将文档、流程、经验、规则和业务知识进行采集、清洗、结构化、标签化、切片、向量化和持续更新的能力。",
+      "dimension": "知识采集机制",
+      "question": "企业是否通过统一入口持续采集业务流程、制度规范、专家经验、项目文档和客户反馈等知识来源？",
       "levels": [
         "知识采集依赖个人经验，重要知识分散在个人或部门内。",
         "已有部分知识收集渠道，但覆盖范围有限，缺少统一入口。",
@@ -1807,18 +1847,19 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "数据治理/CDAO"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-080",
+      "id": "v3-q-083",
+      "sourceRow": 84,
       "theme": "数据与知识库治理",
       "secondary": "知识资产建设与动态更新",
+      "secondaryDefinition": "评估企业是否具备将文档、流程、经验、规则和业务知识进行采集、清洗、结构化、标签化、切片、向量化和持续更新的能力。",
       "dimension": "知识更新机制",
-      "question": "企业是否建立知识定期更新、过期识别和失效清理机制？",
+      "question": "企业是否明确知识更新责任、更新周期、过期识别和失效清理规则，并在主要知识库中持续执行？",
       "levels": [
         "没有知识更新机制，过期或错误知识长期存在。",
         "偶尔人工更新，主要依赖业务人员主动发现问题。",
@@ -1828,16 +1869,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "数据治理团队",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "数据治理/CDAO"
+        "数据治理团队"
       ]
     },
     {
-      "id": "q-081",
+      "id": "v3-q-084",
+      "sourceRow": 85,
       "theme": "数据与知识库治理",
       "secondary": "知识质量与检索优化",
+      "secondaryDefinition": "评估企业是否能够持续提升知识库准确性、完整性、时效性、可检索性和可解释性，并优化RAG召回、重排、答案生成和用户反馈闭环。",
       "dimension": "智能体AI数据基础",
       "question": "数据基础是否已准备好支持智能体AI系统，使其能够基于可信、集成和及时的数据自主行动？",
       "levels": [
@@ -1849,18 +1891,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "数据治理团队",
       "roles": [
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "AI平台/平台团队",
-        "数据治理/CDAO"
+        "数据治理团队"
       ]
     },
     {
-      "id": "q-082",
+      "id": "v3-q-085",
+      "sourceRow": 86,
       "theme": "数据与知识库治理",
       "secondary": "知识质量与检索优化",
+      "secondaryDefinition": "评估企业是否能够持续提升知识库准确性、完整性、时效性、可检索性和可解释性，并优化RAG召回、重排、答案生成和用户反馈闭环。",
       "dimension": "知识质量与检索效果",
       "question": "企业是否持续监控知识库命中率、答案准确率、引用可靠性和用户满意度？",
       "levels": [
@@ -1872,16 +1913,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI应用与模型团队",
       "roles": [
-        "业务负责人",
-        "AI负责人/AI团队",
-        "数据治理/CDAO"
+        "AI应用与模型团队"
       ]
     },
     {
-      "id": "q-083",
+      "id": "v3-q-086",
+      "sourceRow": 87,
       "theme": "数据与知识库治理",
       "secondary": "知识质量与检索优化",
+      "secondaryDefinition": "评估企业是否能够持续提升知识库准确性、完整性、时效性、可检索性和可解释性，并优化RAG召回、重排、答案生成和用户反馈闭环。",
       "dimension": "RAG效果优化",
       "question": "企业是否持续优化RAG召回、重排、答案生成、引用质量和用户反馈闭环？",
       "levels": [
@@ -1893,16 +1935,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "AI应用与模型团队",
       "roles": [
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "数据治理/CDAO"
+        "AI应用与模型团队"
       ]
     },
     {
-      "id": "q-084",
+      "id": "v3-q-087",
+      "sourceRow": 88,
       "theme": "数据与知识库治理",
       "secondary": "数据与知识资产管理机制",
+      "secondaryDefinition": "评估企业是否建立数据与知识资产共治机制，明确业务、IT与AI团队的协同责任，培养员工理解AI数据需求、正确使用和验证AI结果的能力，形成数据驱动决策、知识持续沉淀和AI赋能创新的组织文化。",
       "dimension": "数据与知识资产共治",
       "question": "企业是否建立业务、IT和AI团队共同治理数据与知识资产的协同机制和责任体系？",
       "levels": [
@@ -1914,18 +1957,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "数据治理团队",
       "roles": [
-        "业务负责人",
-        "HR/组织发展",
-        "IT/架构/云平台",
-        "AI负责人/AI团队",
-        "数据治理/CDAO"
+        "数据治理团队"
       ]
     },
     {
-      "id": "q-085",
+      "id": "v3-q-088",
+      "sourceRow": 89,
       "theme": "数据与知识库治理",
       "secondary": "数据与知识资产管理机制",
+      "secondaryDefinition": "评估企业是否建立数据与知识资产共治机制，明确业务、IT与AI团队的协同责任，培养员工理解AI数据需求、正确使用和验证AI结果的能力，形成数据驱动决策、知识持续沉淀和AI赋能创新的组织文化。",
       "dimension": "员工数据素养与AI结果验证",
       "question": "企业是否培养员工理解AI数据需求，以及正确使用和验证AI输出结果的能力？",
       "levels": [
@@ -1937,17 +1979,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 5,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "业务负责人",
-        "HR/组织发展",
-        "AI负责人/AI团队",
-        "数据治理/CDAO"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-086",
+      "id": "v3-q-089",
+      "sourceRow": 90,
       "theme": "数据与知识库治理",
       "secondary": "数据与知识资产管理机制",
+      "secondaryDefinition": "评估企业是否建立数据与知识资产共治机制，明确业务、IT与AI团队的协同责任，培养员工理解AI数据需求、正确使用和验证AI结果的能力，形成数据驱动决策、知识持续沉淀和AI赋能创新的组织文化。",
       "dimension": "数据驱动决策文化",
       "question": "企业是否形成以数据驱动决策的文化，而非依赖经验或直觉？",
       "levels": [
@@ -1959,17 +2001,17 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "业务与产品负责人",
       "roles": [
-        "高管/CEO/董事会",
-        "战略部/PMO",
-        "业务负责人",
-        "数据治理/CDAO"
+        "业务与产品负责人"
       ]
     },
     {
-      "id": "q-087",
+      "id": "v3-q-090",
+      "sourceRow": 91,
       "theme": "数据与知识库治理",
       "secondary": "数据与知识资产管理机制",
+      "secondaryDefinition": "评估企业是否建立数据与知识资产共治机制，明确业务、IT与AI团队的协同责任，培养员工理解AI数据需求、正确使用和验证AI结果的能力，形成数据驱动决策、知识持续沉淀和AI赋能创新的组织文化。",
       "dimension": "知识沉淀与AI创新文化",
       "question": "企业是否形成知识持续沉淀和AI赋能创新的组织文化？",
       "levels": [
@@ -1981,11 +2023,9 @@ window.ASSESSMENT_DATA = {
       ],
       "necessity": "强",
       "weight": 4,
+      "primaryAssessor": "HR与组织发展",
       "roles": [
-        "业务负责人",
-        "HR/组织发展",
-        "AI负责人/AI团队",
-        "采购/生态"
+        "HR与组织发展"
       ]
     }
   ]
